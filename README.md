@@ -19,7 +19,7 @@
 
 - 📝 I regularly write articles on [https://dominic.onrender.com/](https://dominic.onrender.com/)
 
-- 💬 Ask me about **Python, Django**
+- 💬 Ask me about **Python, Django, and Golang**
 
 - 📫 How to reach me **yeboahd24@gmail.com**
 
