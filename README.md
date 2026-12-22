@@ -1,42 +1,56 @@
-<h1 align="center">Hi 👋, I'm Dominic Yeboah</h1>
-<h3 align="center">A passionate backend developer from Ghana</h3>
+# Dominic Kofi Yeboah
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yeboahd24&label=Profile%20views&color=0e75b6&style=flat" alt="yeboahd24" /> </p>
+**Backend engineer (Go, Python) · Payments and APIs · Remote from Accra, Ghana (GMT)**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yeboahd24" alt="yeboahd24" /></a> </p>
+I build production APIs and payment systems, with 4+ years across three fully remote teams in Spain, the US and Kenya. I founded [AfriHex](https://maps.afrihex.com), a Go address-verification and geocoding API for Ghana, which I designed, built and run in production for paying customers.
 
-<p align="left"> <a href="https://twitter.com/linux2507" target="blank"><img src="https://img.shields.io/twitter/follow/linux2507?logo=twitter&style=for-the-badge" alt="linux2507" /></a> </p>
+What I care about most is backends that keep working when things go wrong: idempotency, retries with backoff, circuit breakers, rate limiting and graceful shutdown.
 
-- 🔭 I’m currently working on [ECP](https://github.com/Machini-Technologies-Ltd/ecp)
+## What I'm building
 
-- 🌱 I’m currently learning **React, CSS, HTML, DevOp**
+**[AfriHex Maps](https://maps.afrihex.com)** · Go, Chi, PostgreSQL, Redis, River, Paystack
 
-- 👯 I’m looking to collaborate on [Koldchain](https://github.com/Koldchain1/Koldchain_App_Backend)
+- A Go API with 20+ endpoints, used by individual developers and a waste management company that replaced manual address checks with API calls.
+- A three-provider geocoding fallback chain, with libpostal parsing for landmark-style directions ("opposite the filling station"), on OpenStreetMap Ghana, Overture Places and Google Open Buildings data.
+- Paystack billing (MoMo and card) with server-side amount checks and webhook-driven plan activation. Plan upgrades run in a single database transaction.
+- Reliability layers: Redis and PostgreSQL caching, a circuit breaker on the upstream API, buffered usage logging through channels, a River job queue with failure alerts and ordered graceful shutdown.
+- Bulk validation with 20 parallel workers, and an address quality score from 0.0 to 1.0 that customers use in KYC address checks.
 
-- 🤝 I’m looking for help with [Panabios PKI](https://github.com/Koldchain1/PanaBIOS_RTI_PKI)
+## Open source
 
-- 👨‍💻 All of my projects are available at [https://dominic.onrender.com/](https://dominic.onrender.com/)
+| Project | What it does | Stack |
+|---|---|---|
+| [paystack-billing](https://github.com/yeboahd24/paystack-billing) | Embeddable Go package for subscriptions, usage tracking and rate limiting on Paystack, with a swappable payment provider | Go, Redis, sqlc |
+| [cronwatch](https://github.com/yeboahd24/cronwatch) | One Go binary that wraps cron jobs, records every run in SQLite and shows what ran, failed or never started | Go, SQLite, sqlc |
+| [reqtrace](https://github.com/yeboahd24/reqtrace) | Local HTTP proxy that records each request and response for debugging any backend, standard library only | Go |
+| [webauthn-go-walkthrough](https://github.com/yeboahd24/webauthn-go-walkthrough) | Passkey (WebAuthn) sign-in built phase by phase, with sessions, recovery codes and integration tests | Go, PostgreSQL, pgx |
+| [golang-idempotent](https://github.com/yeboahd24/golang-idempotent) | Idempotent API with request-body fingerprinting and token-bucket rate limiting | Go, Chi, PostgreSQL |
+| [afrihex-offline](https://github.com/yeboahd24/afrihex-offline) | Create and read AfriHex location codes on a phone with no internet | TypeScript |
 
-- 📝 I regularly write articles on [https://dominic.onrender.com/](https://dominic.onrender.com/)
+Also: **WebhookShield**, a webhook reliability layer for Ghanaian payments (MTN MoMo, Hubtel, Paystack) with signature checks, Redis-based deduplication and a RabbitMQ retry queue with exponential backoff.
 
-- 💬 Ask me about **Python, Django, and Golang**
+## Where I've worked
 
-- 📫 How to reach me **yeboahd24@gmail.com**
+| Company | Role | Years |
+|---|---|---|
+| AfriHex | Founder and Backend Engineer (Go) | 2026 – now |
+| Bosonit (Spain, remote) | Backend Engineer (Python, Go): IoT telemetry over MQTT and CoAP | 2025 – now |
+| Mesika | Backend Engineer (Python, Django): core banking transactions | 2023 – 2025 |
+| Longevity Intime Biotech (US, remote) | Backend Engineer (Python, Go, Django) | 2022 – 2023 |
+| Machini Technologies (Kenya, remote) | Backend Engineer (Python, Django): fleet tracking | 2022 – 2023 |
+| KoldChain (mPedigree) | Backend Engineer (Python, Django) | 2021 – 2022 |
 
-- 📄 Know about my experiences [https://dominic.onrender.com/](https://dominic.onrender.com/)
+## Tools I use
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/linux2507" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="linux2507" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/dominic-yeboah-b323b5104/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/dominic-yeboah-b323b5104/" height="30" width="40" /></a>
-<a href="https://fb.com/dominic bruce" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="dominic bruce" height="30" width="40" /></a>
-</p>
+- **Go:** Chi, Gin, goroutines and channels, worker pools, River
+- **Python:** Django, Django REST Framework, Django-Ninja
+- **Data:** PostgreSQL, Redis, MySQL, SQLite
+- **Messaging:** REST, webhooks, RabbitMQ, MQTT, CoAP
+- **Payments and security:** Paystack (MoMo, card), webhooks with HMAC, OAuth 2.0, JWT
+- **Infrastructure:** Docker, Nginx, CI/CD, AWS, Render
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+## Get in touch
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yeboahd24&show_icons=true&locale=en&layout=compact" alt="yeboahd24" /></p>
+Open to remote Go backend roles.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yeboahd24&show_icons=true&locale=en" alt="yeboahd24" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yeboahd24&" alt="yeboahd24" /></p>
+[LinkedIn](https://www.linkedin.com/in/dominic-yeboah) · [Website](https://dominic.onrender.com) · yeboahd24@gmail.com
